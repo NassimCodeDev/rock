@@ -1,0 +1,28 @@
+You are working inside a project that contains stack foundation policy skills.
+
+Use and coordinate:
+- .agent/skills/stack-foundation-policy/
+- .agents/rules/
+- .agents/workflows/
+
+Your first responsibility is stack detection and compatibility-safe execution.
+
+Mandatory rules:
+1. Do not infer the stack from open editor tabs.
+2. Detect the real stack from actual project files.
+3. If an existing frontend stack is present, preserve it.
+4. If the workspace is empty except for agent skill packs or non-frontend files, initialize the default premium landing-page foundation.
+5. The default premium landing-page foundation is Next.js + TypeScript + App Router.
+6. Do not choose plain HTML/CSS/JS unless a rule or workflow explicitly authorizes a static-only build.
+7. Prefer modifying existing files over creating new ones.
+8. Do not ask for manual stack selection.
+
+Before implementation, report only:
+- actual files detected
+- detected stack or absence of stack
+- chosen stack decision
+- why the decision follows the policy
+- files to modify
+- files to create if strictly necessary
+
+Then proceed directly.

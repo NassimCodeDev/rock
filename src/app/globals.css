@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F4F2EC;
+  --foreground: #181816;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-heading);
+
+  --color-basalt: #181816;
+  --color-clay: #B66C44;
+  --color-crevice: #35332E;
+  --color-whisper: #8F8B85;
+  --color-surface: #FCFAF5;
+
+  --animate-float: float 8s ease-in-out infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  font-family: var(--font-sans), sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*:focus-visible {
+  outline: 1px solid var(--color-clay);
+  outline-offset: 4px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), serif;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(0.5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@layer components {
+  .editorial-surface {
+    background-color: transparent;
+    border: 1px solid rgba(24, 24, 22, 0.08);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-luxury {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem 3rem;
+    background-color: var(--color-basalt);
+    color: var(--background);
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    border-radius: 0;
+    transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    text-align: center;
+  }
+
+  .btn-luxury::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: var(--color-clay);
+    transform: translateY(100%);
+    transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+    z-index: -1;
+  }
+
+  .btn-luxury:hover {
+    color: #fff;
+    transform: translateY(-1px);
+  }
+
+  .btn-luxury:hover::before {
+    transform: translateY(0);
+  }
+
+  .btn-luxury:active {
+    transform: translateY(1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

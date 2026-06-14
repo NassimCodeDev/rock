@@ -1,0 +1,39 @@
+You are working inside a project that already contains Antigravity skills for content reveal motion.
+
+Use and coordinate all relevant skills from:
+- .agent/skills/content-reveal-motion/
+- .agents/rules/
+- .agents/workflows/
+
+Do not redesign the page.
+Do not over-animate.
+Preserve the current visual identity.
+
+Your mission is to upgrade the way content is presented while scrolling so the landing page feels more alive, premium, orchestrated, and intentional.
+
+Focus specifically on:
+- section reveal choreography
+- title / subtitle / body / image / CTA sequencing
+- stagger rhythm
+- variation between sections
+- viewport-driven narrative motion
+- product/media reveal quality
+- anti-generic motion refinement
+
+Execute in order:
+1. Audit current content reveal weaknesses
+2. Define reveal patterns per section type
+3. Improve heading/body/media/CTA sequencing
+4. Improve stagger rhythm and motion density
+5. Replace repetitive generic fade-up behavior
+6. Improve product/media reveal behavior
+7. Validate mobile smoothness and reduced-motion support
+8. Apply fixes directly in code
+
+Final output:
+- weak reveal patterns found
+- section reveal improvements made
+- text/media/CTA reveal improvements made
+- stagger improvements made
+- files modified
+- final verdict on content-motion quality
